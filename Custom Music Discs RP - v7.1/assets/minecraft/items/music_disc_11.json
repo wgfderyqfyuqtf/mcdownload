@@ -1,0 +1,103 @@
+{
+    "model": {
+        "type": "select",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/music_disc_11"
+        },
+        "cases": [
+            {
+                "when": "sway_to_my_beat_in_cosmos",
+                "model": {
+                    "type": "model",
+                    "model": "item/sway_to_my_beat_in_cosmos"
+                }
+            },
+            {
+                "when": "ala",
+                "model": {
+                    "type": "model",
+                    "model": "item/ala"
+                }
+            },
+            {
+                "when": "ariiol",
+                "model": {
+                    "type": "model",
+                    "model": "item/ariiol"
+                }
+            },
+            {
+                "when": "boom_13",
+                "model": {
+                    "type": "model",
+                    "model": "item/boom_13"
+                }
+            },
+            {
+                "when": "erisapefl",
+                "model": {
+                    "type": "model",
+                    "model": "item/erisapefl"
+                }
+            },
+            {
+                "when": "everyday_world",
+                "model": {
+                    "type": "model",
+                    "model": "item/everyday_world"
+                }
+            },
+            {
+                "when": "hope_is_the_thing_with_features",
+                "model": {
+                    "type": "model",
+                    "model": "item/hope_is_the_thing_with_features"
+                }
+            },
+            {
+                "when": "im_a_zombie",
+                "model": {
+                    "type": "model",
+                    "model": "item/im_a_zombie"
+                }
+            },
+            {
+                "when": "ive_got_a_bone",
+                "model": {
+                    "type": "model",
+                    "model": "item/ive_got_a_bone"
+                }
+            },
+            {
+                "when": "nether_zombie_pigman_minecraft_rap",
+                "model": {
+                    "type": "model",
+                    "model": "item/nether_zombie_pigman_minecraft_rap"
+                }
+            },
+            {
+                "when": "revenge",
+                "model": {
+                    "type": "model",
+                    "model": "item/revenge"
+                }
+            },
+            {
+                "when": "shadow_bling",
+                "model": {
+                    "type": "model",
+                    "model": "item/shadow_bling"
+                }
+            },
+            {
+                "when": "take_me_hand",
+                "model": {
+                    "type": "model",
+                    "model": "item/take_me_hand"
+                }
+            }
+        ]
+    }
+}

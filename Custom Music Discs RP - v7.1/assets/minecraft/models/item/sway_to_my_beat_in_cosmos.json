@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "minecraft:item/newcd/music_disc_sway_to_my_beat_in_cosmos"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "minecraft:item/newcd/music_disc_ive_got_a_bone"
+    }
+}

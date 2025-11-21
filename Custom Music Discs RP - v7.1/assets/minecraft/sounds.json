@@ -1,0 +1,106 @@
+{
+    "music_disc.sway_to_my_beat_in_cosmos": {
+        "sounds": [
+            {
+                "name": "records/song_sway_to_my_beat_in_cosmos",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.ala": {
+        "sounds": [
+            {
+                "name": "records/song_ala",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.ariiol": {
+        "sounds": [
+            {
+                "name": "records/song_ariiol",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.boom_13": {
+        "sounds": [
+            {
+                "name": "records/song_boom_13",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.erisapefl": {
+        "sounds": [
+            {
+                "name": "records/song_erisapefl",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.everyday_world": {
+        "sounds": [
+            {
+                "name": "records/song_everyday_world",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.hope_is_the_thing_with_features": {
+        "sounds": [
+            {
+                "name": "records/song_hope_is_the_thing_with_features",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.im_a_zombie": {
+        "sounds": [
+            {
+                "name": "records/song_im_a_zombie",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.ive_got_a_bone": {
+        "sounds": [
+            {
+                "name": "records/song_ive_got_a_bone",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.nether_zombie_pigman_minecraft_rap": {
+        "sounds": [
+            {
+                "name": "records/song_nether_zombie_pigman_minecraft_rap",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.revenge": {
+        "sounds": [
+            {
+                "name": "records/song_revenge",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.shadow_bling": {
+        "sounds": [
+            {
+                "name": "records/song_shadow_bling",
+                "stream": true
+            }
+        ]
+    },
+    "music_disc.take_me_hand": {
+        "sounds": [
+            {
+                "name": "records/song_take_me_hand",
+                "stream": true
+            }
+        ]
+    }
+}
